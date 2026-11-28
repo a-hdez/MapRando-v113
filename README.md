@@ -1,10 +1,8 @@
 # Super Metroid Map Rando
 
-This is the repository for the [Super Metroid Map Rando](https://maprando.com) project, which randomly rearranges how the Super Metroid rooms connect to each other, creating fresh randomized worlds for players to explore.
+This repository is a clone of the map rando project, version 113, which randomly rearranges how the Super Metroid rooms connect to each other, creating fresh randomized worlds for players to explore. You can play a 113 seed at [Classic Map Rando](https://classicmaprando.com).
 
 ## Development
-
-If you are interested in contributing, feel free to reach out on the [Discord](https://discord.gg/Gc99YV2ZcB). There are a few ways to run the randomizer for development, described in detail below.
 
 - Run the web service using Docker
 - Run the web service using Cargo
